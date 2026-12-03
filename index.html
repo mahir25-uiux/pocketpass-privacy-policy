@@ -1,166 +1,197 @@
 ```html
-<div class="pp-policy">
+<div class="pp-page">
 <style>
-.pp-policy {
-  width: 100%;
-  max-width: 900px;
-  margin: 20px auto;
-  padding: 0 16px;
-  color: #333;
+.pp-page {
+  background: #f4f5f7;
+  padding: 22px 14px;
+  margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
+  color: #333;
+  font-size: 15px;
   line-height: 1.75;
-  overflow-wrap: break-word;
+  width: 100%;
   box-sizing: border-box;
 }
-.pp-policy * {
+.pp-page * {
   box-sizing: border-box;
 }
-.pp-policy .pp-header {
-  background: #f3f6ff;
-  padding: 30px 20px;
-  border-radius: 12px;
+.pp-wrap {
+  max-width: 850px;
+  margin: auto;
+}
+.pp-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px 24px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.035);
+}
+.pp-heading {
   text-align: center;
-  margin-bottom: 28px;
+  padding: 30px 20px;
 }
-.pp-policy .pp-header h1 {
+.pp-heading h1 {
+  font-size: 29px;
   color: #2451a4;
-  font-size: 30px;
   margin: 0 0 8px;
 }
-.pp-policy .pp-header p {
-  margin: 0;
-  color: #666;
+.pp-heading p {
+  margin: 3px 0;
+  color: #777;
   font-size: 14px;
 }
-.pp-policy h2 {
+.pp-card h2 {
+  font-size: 18px;
   color: #2451a4;
-  font-size: 20px;
-  line-height: 1.4;
-  margin: 27px 0 10px;
+  margin: 0 0 12px;
+  font-weight: 700;
 }
-.pp-policy p {
+.pp-card p {
+  margin: 8px 0;
+}
+.pp-card ul {
+  padding-left: 22px;
   margin: 10px 0;
 }
-.pp-policy ul {
-  padding-left: 23px;
-  margin: 10px 0;
-}
-.pp-policy li {
+.pp-card li {
   margin-bottom: 6px;
 }
-.pp-policy a {
+.pp-card a {
   color: #2451a4;
+  text-decoration: none;
   overflow-wrap: anywhere;
 }
-.pp-policy .pp-footer {
-  border-top: 1px solid #e5e5e5;
-  margin-top: 30px;
-  padding: 18px 0;
+.pp-card a:hover {
+  text-decoration: underline;
+}
+.pp-footer {
   text-align: center;
   color: #777;
   font-size: 13px;
+  padding: 18px 10px;
 }
-@media screen and (max-width: 600px) {
-  .pp-policy {
-    padding: 0 12px;
-    margin: 12px auto;
-    font-size: 15px;
-    line-height: 1.7;
+@media(max-width:600px) {
+  .pp-page {
+    padding: 12px 10px;
+    font-size: 14px;
   }
-  .pp-policy .pp-header {
-    padding: 23px 14px;
-    margin-bottom: 22px;
-    border-radius: 9px;
+  .pp-card {
+    padding: 18px 16px;
+    margin-bottom: 11px;
+    border-radius: 12px;
   }
-  .pp-policy .pp-header h1 {
+  .pp-heading {
+    padding: 24px 14px;
+  }
+  .pp-heading h1 {
     font-size: 25px;
   }
-  .pp-policy .pp-header p {
-    font-size: 13px;
-  }
-  .pp-policy h2 {
-    font-size: 18px;
-    margin-top: 23px;
-  }
-  .pp-policy ul {
-    padding-left: 20px;
+  .pp-card h2 {
+    font-size: 17px;
   }
 }
 </style>
 
-<div class="pp-header">
+<div class="pp-wrap">
+
+<div class="pp-card pp-heading">
   <h1>Privacy Policy</h1>
   <p>PocketPass – Educational App</p>
   <p>Last Updated: December 3, 2026</p>
 </div>
 
+<div class="pp-card">
 <h2>1. About PocketPass</h2>
 <p>PocketPass is an educational application for students of Classes 9th to 12th. It provides books, notes, PDFs, previous year questions (PYQs), MCQs, practice tests, solutions and other study materials.</p>
+</div>
 
+<div class="pp-card">
 <h2>2. Information We Collect</h2>
 <p>We may collect the following information when you use PocketPass:</p>
 <ul>
-  <li>Name and profile photo.</li>
-  <li>Email address through Google Sign-In.</li>
-  <li>Phone number, if provided.</li>
-  <li>State and district, if provided.</li>
-  <li>Selected class and education board.</li>
-  <li>Quiz answers, test results and learning progress.</li>
+<li>Name and profile photo.</li>
+<li>Email address through Google Sign-In.</li>
+<li>Phone number, if provided.</li>
+<li>State and district, if provided.</li>
+<li>Selected class and education board.</li>
+<li>Quiz answers, test results and learning progress.</li>
 </ul>
+</div>
 
+<div class="pp-card">
 <h2>3. Google Sign-In</h2>
 <p>PocketPass allows users to sign in using Google. We may receive your name, email address and profile photo during authentication. We do not receive or store your Google account password.</p>
+</div>
 
+<div class="pp-card">
 <h2>4. How We Use Your Information</h2>
 <p>We use your information to:</p>
 <ul>
-  <li>Create and manage your account.</li>
-  <li>Display and update your profile.</li>
-  <li>Provide study materials according to your class and board.</li>
-  <li>Save quiz answers, test results and learning progress.</li>
-  <li>Improve app performance and security.</li>
-  <li>Display advertisements within the application.</li>
+<li>Create and manage your account.</li>
+<li>Display and update your profile.</li>
+<li>Provide study materials according to your class and board.</li>
+<li>Save quiz answers, test results and learning progress.</li>
+<li>Improve app performance and security.</li>
+<li>Display advertisements within the application.</li>
 </ul>
+</div>
 
+<div class="pp-card">
 <h2>5. Advertisements (Google AdMob)</h2>
 <p>PocketPass uses Google AdMob to display advertisements.</p>
 <p>We may show:</p>
 <ul>
-  <li><strong>Banner Ads:</strong> Small advertisements at the bottom of selected screens.</li>
-  <li><strong>Interstitial Ads:</strong> Full-screen advertisements at selected points, such as after viewing solutions or test results.</li>
+<li><strong>Banner Ads:</strong> Small advertisements at the bottom of selected screens.</li>
+<li><strong>Interstitial Ads:</strong> Full-screen advertisements at selected points, such as after viewing solutions or test results.</li>
 </ul>
 <p>Google AdMob may collect information such as device details, Advertising ID, IP address and ad interactions to display and measure advertisements.</p>
 <p>Ads may be personalized or non-personalized depending on user settings, consent and applicable policies.</p>
 <p>Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+</div>
 
+<div class="pp-card">
 <h2>6. Data Storage and Sharing</h2>
 <p>PocketPass uses Google services for authentication and Supabase for configured account, database and storage services.</p>
 <p>We do not sell your personal information. Information may be shared with service providers when necessary to operate the app or when required by law.</p>
+</div>
 
+<div class="pp-card">
 <h2>7. Data Security</h2>
 <p>We take reasonable steps to protect your personal information against unauthorized access, loss or misuse. However, no online service can guarantee complete security.</p>
+</div>
 
+<div class="pp-card">
 <h2>8. Data Retention</h2>
 <p>We retain your information only as long as necessary to provide our services, maintain your account and fulfill legal requirements.</p>
+</div>
 
+<div class="pp-card">
 <h2>9. Account and Data Deletion</h2>
 <p>Users can request deletion of their PocketPass account and associated personal information through the account deletion feature, where available, or by contacting our support team.</p>
 <p>Some information may be retained where required by law or for legitimate security purposes.</p>
+</div>
 
+<div class="pp-card">
 <h2>10. Children's Privacy</h2>
 <p>PocketPass provides educational resources for students, including minors. We aim to protect student information and follow applicable child privacy and advertising policies. Where required, parental or guardian consent will be obtained.</p>
+</div>
 
+<div class="pp-card">
 <h2>11. Changes to This Policy</h2>
 <p>We may update this Privacy Policy from time to time. Any changes will be published on this page with an updated date.</p>
+</div>
 
+<div class="pp-card">
 <h2>12. Contact Us</h2>
 <p>If you have questions about this Privacy Policy or want to request account deletion, contact us:</p>
 <p><strong>App Name:</strong> PocketPass</p>
 <p><strong>Email:</strong> YOUR_SUPPORT_EMAIL</p>
+</div>
 
 <div class="pp-footer">
-  © 2026 PocketPass. All Rights Reserved.
+© 2026 PocketPass. All Rights Reserved.
+</div>
+
 </div>
 </div>
 ```
